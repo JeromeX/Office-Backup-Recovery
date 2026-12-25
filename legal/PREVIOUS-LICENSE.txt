@@ -1,0 +1,25 @@
+PROPRIETÄRE LIZENZ – NUR FÜR DEN PRIVATEN GEBRAUCH
+
+Software: Office Backup & Recovery M365
+Copyright (c) 2025 - Malte Speck. Alle Rechte vorbehalten.
+
+Diese Software wird "wie besehen" zur Verfügung gestellt, ohne jegliche Gewährleistung. 
+Die Nutzung dieser Software unterliegt den folgenden Bedingungen:
+
+1. ERLAUBTE NUTZUNG:
+Die Nutzung dieser Software ist ausschließlich für private, nicht-kommerzielle Zwecke gestattet. 
+
+2. EINSCHRÄNKUNGEN:
+Es ist ausdrücklich untersagt:
+- Die Software oder Teile davon zu verkaufen, zu vermieten oder zu leasen.
+- Die Software für geschäftliche oder kommerzielle Dienstleistungen einzusetzen.
+- Den Quellcode zu verändern oder als eigenes Produkt unter anderem Namen zu verbreiten, 
+  sofern keine ausdrückliche schriftliche Genehmigung des Urhebers vorliegt.
+
+3. HAFTUNGSAUSSCHLUSS:
+Der Urheber übernimmt keine Haftung für etwaige Schäden, Datenverluste oder Unterbrechungen, 
+die durch die Verwendung dieser Software entstehen. Die Nutzung erfolgt auf eigene Gefahr.
+
+4. URHEBERRECHTSHINWEIS:
+Sämtliche Copyright-Hinweise innerhalb der Software (insbesondere die Namen Malte Speck) 
+dürfen nicht entfernt oder unkenntlich gemacht werden.

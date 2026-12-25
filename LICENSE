@@ -1,25 +1,36 @@
-PROPRIETÄRE LIZENZ – NUR FÜR DEN PRIVATEN GEBRAUCH
+Office-Backup-Recovery
+Proprietary Freeware License – Private Use Only
 
-Software: Office Backup & Recovery M365
-Copyright (c) 2025 - Malte Speck. Alle Rechte vorbehalten.
+Copyright (c) 2026 Malte Speck (JeromeX).
+All rights reserved.
 
-Diese Software wird "wie besehen" zur Verfügung gestellt, ohne jegliche Gewährleistung. 
-Die Nutzung dieser Software unterliegt den folgenden Bedingungen:
+1. Private Use
+Permission is granted to install and use the software
+free of charge for personal, non-commercial purposes only.
 
-1. ERLAUBTE NUTZUNG:
-Die Nutzung dieser Software ist ausschließlich für private, nicht-kommerzielle Zwecke gestattet. 
+2. Commercial Use
+Commercial, professional, business and organizational
+use is prohibited without prior written permission.
 
-2. EINSCHRÄNKUNGEN:
-Es ist ausdrücklich untersagt:
-- Die Software oder Teile davon zu verkaufen, zu vermieten oder zu leasen.
-- Die Software für geschäftliche oder kommerzielle Dienstleistungen einzusetzen.
-- Den Quellcode zu verändern oder als eigenes Produkt unter anderem Namen zu verbreiten, 
-  sofern keine ausdrückliche schriftliche Genehmigung des Urhebers vorliegt.
+3. Closed Source
+The proprietary software is closed-source.
+No right to access the proprietary source code is granted.
+The software is not licensed as open-source software.
 
-3. HAFTUNGSAUSSCHLUSS:
-Der Urheber übernimmt keine Haftung für etwaige Schäden, Datenverluste oder Unterbrechungen, 
-die durch die Verwendung dieser Software entstehen. Die Nutzung erfolgt auf eigene Gefahr.
+4. Restrictions
+Modification, redistribution, resale, sublicensing and
+reverse engineering of proprietary components are prohibited
+except where expressly permitted by applicable law.
 
-4. URHEBERRECHTSHINWEIS:
-Sämtliche Copyright-Hinweise innerhalb der Software (insbesondere die Namen Malte Speck) 
-dürfen nicht entfernt oder unkenntlich gemacht werden.
+5. Third-Party Components
+Third-party components remain subject to their respective
+licenses. Previously validly granted rights remain unaffected.
+
+6. Warranty and Liability
+The software is provided AS IS, without warranty,
+to the extent permitted by applicable law.
+Mandatory statutory rights remain unaffected.
+
+7. Contact
+https://github.com/JeromeX
+https://meerheimatliebe.de
